@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#05070d">
+  <meta name="description" content="BMW WORLD — BMW tarixi, 40 dan ortiq model, zavodlar, texnologiyalar, galereya, taqqoslash va interaktiv test. Premium avtomobil ensiklopediyasi.">
+  <title>BMW WORLD — The Ultimate Driving Experience</title>
+  <link rel="preconnect" href="https://commons.wikimedia.org">
+  <link rel="preconnect" href="https://thumb.wikimedia.org">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%23000' stroke='%230066b1' stroke-width='4'/%3E%3Cpath d='M50 2 A48 48 0 0 1 98 50 L50 50 Z' fill='%230066b1'/%3E%3Cpath d='M50 98 A48 48 0 0 1 2 50 L50 50 Z' fill='%230066b1'/%3E%3Ccircle cx='50' cy='50' r='17' fill='%23000' stroke='%23fff' stroke-width='3'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- LOADING ANIMATION -->
+  <div class="loader" id="loader" aria-label="Sahifa yuklanmoqda">
+    <div class="loader__roundel">
+      <span class="loader__quarter loader__quarter--a"></span>
+      <span class="loader__quarter loader__quarter--b"></span>
+      <span class="loader__inner">BMW</span>
+    </div>
+    <p class="loader__text">BMW WORLD yuklanmoqda<span class="loader__dots"></span></p>
+    <div class="loader__track"><span class="loader__fill" id="loaderFill"></span></div>
+  </div>
+
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- STICKY NAVIGATION -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="brand" aria-label="BMW WORLD bosh sahifa">
+        <span class="brand__mark" aria-hidden="true">
+          <span class="brand__mark-quarter brand__mark-quarter--top"></span>
+          <span class="brand__mark-quarter brand__mark-quarter--bottom"></span>
+          <span class="brand__mark-core">BMW</span>
+        </span>
+        <span class="brand__text">BMW <b>WORLD</b><small>ULTIMATE DRIVING</small></span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navMenu" aria-label="Menyu ochish">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Asosiy menyu">
+        <a href="#home" class="nav-link is-active">Bosh sahifa</a>
+        <a href="#history" class="nav-link">BMW tarixi</a>
+        <a href="#catalog" class="nav-link">Avtomobillar</a>
+        <a href="#m-series" class="nav-link">M seriyasi</a>
+        <a href="#x-series" class="nav-link">X seriyasi</a>
+        <a href="#electric" class="nav-link">Elektr avtomobillar</a>
+        <a href="#factories" class="nav-link">Zavodlar</a>
+        <a href="#technology" class="nav-link">Texnologiyalar</a>
+        <a href="#gallery" class="nav-link">Galereya</a>
+        <a href="#facts" class="nav-link">Qiziqarli faktlar</a>
+        <a href="#contact" class="nav-link">Aloqa</a>
+      </nav>
+      <button class="nav-quiz" type="button" data-scroll-to="#quiz" aria-label="BMW testiga o'tish">TESTNI BOSHLASH</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HERO -->
+    <section class="hero" id="home" aria-labelledby="heroTitle">
+      <div class="hero__bg" id="heroBg" aria-hidden="true"></div>
+      <div class="hero__glow hero__glow--one" aria-hidden="true"></div>
+      <div class="hero__glow hero__glow--two" aria-hidden="true"></div>
+      <div class="hero__grid" aria-hidden="true"></div>
+      <div class="hero__vignette" aria-hidden="true"></div>
+
+      <div class="hero__content">
+        <p class="hero__eyebrow"><span></span> 1916 — Hozirgi kungacha <span></span></p>
+        <h1 id="heroTitle" class="hero__title">
+          <span class="hero__title-line reveal-word">BMW</span>
+          <span class="hero__title-line hero__title-line--accent reveal-word">WORLD</span>
+        </h1>
+        <p class="hero__tagline">THE ULTIMATE DRIVING EXPERIENCE</p>
+        <p class="hero__lead">BMW avtomobillari dunyosiga xush kelibsiz! Tarix, mexanika, dizayn va muhandislik mahoratining barcha qirralarini kashf eting.</p>
+        <div class="hero__actions">
+          <a href="#catalog" class="btn btn--primary">BMW modellarini ko‘rish <span aria-hidden="true">→</span></a>
+          <a href="#history" class="btn btn--ghost">BMW tarixi bilan tanishish <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero__stats" aria-label="Sayt statistikasi">
+          <div class="hero-stat"><strong data-count="1916">1916</strong><span>Tashkil topgan yil</span></div>
+          <div class="hero-stat"><strong data-count="40">40+</strong><span>Model katalogi</span></div>
+          <div class="hero-stat"><strong data-count="7">7</strong><span>Ishlab chiqarish zavodi</span></div>
+          <div class="hero-stat"><strong data-count="110">110</strong><span>Yillik tajriba</span></div>
+        </div>
+      </div>
+
+      <a href="#history" class="scroll-cue" aria-label="Pastga aylantirish">
+        <span class="scroll-cue__mouse"><span></span></span>
+        <span class="scroll-cue__text">PASTGA AYLANTIRING</span>
+      </a>
+    </section>
+
+    <!-- 2. HISTORY -->
+    <section class="section section--history" id="history" aria-labelledby="historyTitle">
+      <div class="container">
+        <header class="section-head">
+          <div>
+            <p class="kicker">01 / MEROS</p>
+            <h2 id="historyTitle" class="section-title">BMW kompaniyasi <em>tarixi</em></h2>
+          </div>
+          <p class="section-intro">Bayerische Motoren Werke — 1916-yilda Myunxenda tug‘ilgan va dunyoning eng mashhur muhandislik brendlaridan biriga aylangan kompaniya. Quyida uning shakllanishining asosiy bosqichlari.</p>
+        </header>
+        <div class="card-grid card-grid--history" id="historyGrid"></div>
+      </div>
+    </section>
+
+    <!-- 3. TIMELINE -->
+    <section class="section section--timeline" id="timeline" aria-labelledby="timelineTitle">
+      <div class="container">
+        <header class="section-head section-head--center">
+          <div>
+            <p class="kicker">02 / RIVOJLANISH</p>
+            <h2 id="timelineTitle" class="section-title">Avtomobillarning <em>rivojlanishi</em></h2>
+          </div>
+          <p class="section-intro">Dvigateldan tortib raqamli kokpitgacha: BMW muhandisligining o‘n bosqichi.</p>
+        </header>
+        <div class="timeline" id="timelineTrack"></div>
+      </div>
+    </section>
+
+    <!-- 4. CATALOG -->
+    <section class="section section--catalog" id="catalog" aria-labelledby="catalogTitle">
+      <div class="container">
+        <header class="section-head">
+          <div>
+            <p class="kicker">03 / KATALOG</p>
+            <h2 id="catalogTitle" class="section-title">BMW avtomobillari <em>katalogi</em></h2>
+          </div>
+          <p class="section-intro">3 va 5 seriyalarning barcha mashhur avlodlari, M va X seriyalari, shuningdek elektr modellar — ishlab chiqarish yillari, shaharlari va zavodlari bilan birga.</p>
+        </header>
+
+        <div class="catalog-tools">
+          <div class="filter-chips" id="catalogFilters" role="group" aria-label="Kategorya bo‘yicha filtr">
+            <button type="button" class="chip is-active" data-filter="all">Barchasi</button>
+            <button type="button" class="chip" data-filter="3-series">3 seriyasi</button>
+            <button type="button" class="chip" data-filter="5-series">5 seriyasi</button>
+            <button type="button" class="chip" data-filter="m-series">M seriyasi</button>
+            <button type="button" class="chip" data-filter="x-series">X seriyasi</button>
+            <button type="button" class="chip" data-filter="electric">Elektr</button>
+            <button type="button" class="chip" data-filter="other">Boshqalar</button>
+          </div>
+          <div class="catalog-search">
+            <label for="catalogSearch" class="sr-only">Model qidirish</label>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input id="catalogSearch" type="search" placeholder="Model yoki avlod qidirish..." autocomplete="off">
+          </div>
+        </div>
+        <p class="catalog-count" id="catalogCount" aria-live="polite"></p>
+        <div class="card-grid card-grid--cars" id="catalogGrid"></div>
+        <div class="empty-state" id="catalogEmpty" hidden>
+          <span>⌕</span>
+          <h3>Hech narsa topilmadi</h3>
+          <p>Boshqa model nomi yoki kategoriyani sinab ko‘ring.</p>
+          <button type="button" class="btn btn--ghost" id="resetFilters">Filtrlarni tiklash</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. M SERIES -->
+    <section class="section section--m" id="m-series" aria-labelledby="mTitle">
+      <div class="container">
+        <header class="section-head">
+          <div>
+            <p class="kicker">04 / MOTORSPORT</p>
+            <h2 id="mTitle" class="section-title">BMW <em>M seriyasi</em></h2>
+          </div>
+          <p class="section-intro">M — Motorsport. 1972-yilda yaratilgan bo‘lim oddiy yo‘l avtomobillariga poyga texnologiyalarini olib keldi.</p>
+        </header>
+        <div class="feature-strip" id="mFeatures"></div>
+        <div class="card-grid card-grid--m" id="mGrid"></div>
+      </div>
+    </section>
+
+    <!-- 6. X SERIES -->
+    <section class="section section--x" id="x-series" aria-labelledby="xTitle">
+      <div class="container">
+        <header class="section-head">
+          <div>
+            <p class="kicker">05 / SUV</p>
+            <h2 id="xTitle" class="section-title">BMW <em>X seriyasi</em></h2>
+          </div>
+          <p class="section-intro">X1 dan X7 gacha: shahar krossoverlaridan tortib hashamatli yetti o‘rindiqli flagmanlargacha.</p>
+        </header>
+        <div class="card-grid card-grid--x" id="xGrid"></div>
+      </div>
+    </section>
+
+    <!-- 7. ELECTRIC -->
+    <section class="section section--electric" id="electric" aria-labelledby="evTitle">
+      <div class="container">
+        <header class="section-head">
+          <div>
+            <p class="kicker">06 / ELECTRIC MOBILITY</p>
+            <h2 id="evTitle" class="section-title">BMW <em>elektromobillari</em></h2>
+          </div>
+          <p class="section-intro">i3, i4, i5, i7, iX va i8 — BMWning elektrlashtirish yo‘lidagi eng muhim qadamlar.</p>
+        </header>
+        <div class="card-grid card-grid--ev" id="evGrid"></div>
+      </div>
+    </section>
+
+    <!-- 8. FACTORIES -->
+    <section class="section section--factories" id="factories" aria-labelledby="factoryTitle">
+      <div class="container">
+        <header class="section-head">
+          <div>
+            <p class="kicker">07 / PRODUCTION</p>
+            <h2 id="factoryTitle" class="section-title">Ishlab chiqarish <em>zavodlari</em></h2>
+          </div>
+          <p class="section-intro">Yetti mamlakat, yetti shahar, bitta standart. BMW zavodlari butun dunyo bo‘ylab ishlab chiqarish tarmog‘ini tashkil etadi.</p>
+        </header>
+        <div class="card-grid card-grid--factory" id="factoryGrid"></div>
+      </div>
+    </section>
+
+    <!-- 9. TECHNOLOGY -->
+    <section class="section section--tech" id="technology" aria-labelledby="techTitle">
+      <div class="container">
+        <header class="section-head section-head--center">
+          <div>
+            <p class="kicker">08 / ENGINEERING</p>
+            <h2 id="techTitle" class="section-title">BMW <em>texnologiyalari</em></h2>
+          </div>
+          <p class="section-intro">Har bir BMW — dvigatel, shassi, elektronika va dizayn uyg‘unligidir.</p>
+        </header>
+        <div class="card-grid card-grid--tech" id="techGrid"></div>
+      </div>
+    </section>
+
+    <!-- 10. LOGO -->
+    <section class="section section--logo" id="logo" aria-labelledby="logoTitle">
+      <div class="container">
+        <header class="section-head">
+          <div>
+            <p class="kicker">09 / IDENTITY</p>
+            <h2 id="logoTitle" class="section-title">BMW logotipi <em>tarishi</em></h2>
+          </div>
+          <p class="section-intro">Ko‘k-oq disk bugun butun dunyoda tanish belgidir. Uning ildizi 100 yildan ortiqroq tarixga ega.</p>
+        </header>
+        <div class="card-grid card-grid--logo" id="logoGrid"></div>
+      </div>
+    </section>
+
+    <!-- 11. GALLERY -->
+    <section class="section section--gallery" id="gallery" aria-labelledby="galleryTitle">
+      <div class="container">
+        <header class="section-head">
+          <div>
+            <p class="kicker">10 / VISUAL STORY</p>
+            <h2 id="galleryTitle" class="section-title">BMW <em>galereyasi</em></h2>
+          </div>
+          <p class="section-intro">Rasmga bosib, avtomobilni katta ko‘rinishda tomosha qiling. O‘ng va chap o‘q tugmalari bilan almashib chiqishingiz mumkin.</p>
+        </header>
+        <div class="gallery-grid" id="galleryGrid"></div>
+      </div>
+    </section>
+
+    <!-- 12. FACTS -->
+    <section class="section section--facts" id="facts" aria-labelledby="factsTitle">
+      <div class="container">
+        <header class="section-head section-head--center">
+          <div>
+            <p class="kicker">11 / DETAILS</p>
+            <h2 id="factsTitle" class="section-title">Qiziqarli <em>faktlar</em></h2>
+          </div>
+          <p class="section-intro">Kichik detallar katta tarixni hikoya qiladi.</p>
+        </header>
+        <div class="card-grid card-grid--facts" id="factsGrid"></div>
+      </div>
+    </section>
+
+    <!-- 13. COMPARE -->
+    <section class="section section--compare" id="compare" aria-labelledby="compareTitle">
+      <div class="container">
+        <header class="section-head section-head--center">
+          <div>
+            <p class="kicker">12 / HEAD TO HEAD</p>
+            <h2 id="compareTitle" class="section-title">BMW <em>taqqoslash</em></h2>
+          </div>
+          <p class="section-intro">Ikki modelni tanlang va ularning asosiy ko‘rsatkichlarini yonma-yon solishtiring.</p>
+        </header>
+        <div class="compare-panel">
+          <div class="compare-controls">
+            <label class="select-field">
+              <span>Birinchi avtomobil</span>
+              <select id="compareA"></select>
+            </label>
+            <button type="button" class="compare-swap" id="compareSwap" aria-label="Avtomobillarni almashtirish">⇄</button>
+            <label class="select-field">
+              <span>Ikkinchi avtomobil</span>
+              <select id="compareB"></select>
+            </label>
+            <button type="button" class="btn btn--primary" id="compareRun">Taqqoslash</button>
+          </div>
+          <div class="compare-result" id="compareResult" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 14. QUIZ -->
+    <section class="section section--quiz" id="quiz" aria-labelledby="quizTitle">
+      <div class="container">
+        <header class="section-head section-head--center">
+          <div>
+            <p class="kicker">13 / KNOWLEDGE TEST</p>
+            <h2 id="quizTitle" class="section-title">BMW <em>quiz</em> — savol-javob</h2>
+          </div>
+          <p class="section-intro">15 ta savol, 4 ta javob varianti. To‘g‘ri javob uchun ball oling.</p>
+        </header>
+        <div class="quiz-panel" id="quizPanel">
+          <div class="quiz-progress">
+            <div class="quiz-progress__top"><span id="quizQuestionCount">1-savol</span><span id="quizScoreLive">0 ball</span></div>
+            <div class="quiz-progress__track"><span id="quizProgressBar"></span></div>
+          </div>
+          <div id="quizBody" class="quiz-body"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 15. CONTACT -->
+    <section class="section section--contact" id="contact" aria-labelledby="contactTitle">
+      <div class="container">
+        <div class="contact-card">
+          <div class="contact-card__glow" aria-hidden="true"></div>
+          <div class="contact-card__main">
+            <p class="kicker">14 / BIZ BILAN ALOQA</p>
+            <h2 id="contactTitle" class="section-title">BMW <em>WORLD</em></h2>
+            <p>BMW WORLD — BMW muxlislari uchun yaratilgan katta avtomobil ensiklopediyasi. Tarixiy ma’lumotlar, texnik xususiyatlar va interaktiv tajribalar bir joyda.</p>
+            <div class="contact-socials" aria-label="Ijtimoiy tarmoqlar">
+              <a class="social" href="https://www.instagram.com/bmw/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">ig</a>
+              <a class="social" href="https://www.youtube.com/user/BMW" target="_blank" rel="noopener noreferrer" aria-label="YouTube">▶</a>
+              <a class="social" href="https://www.facebook.com/BMW" target="_blank" rel="noopener noreferrer" aria-label="Facebook">f</a>
+              <a class="social" href="https://www.x.com/BMW" target="_blank" rel="noopener noreferrer" aria-label="X">𝕏</a>
+            </div>
+          </div>
+          <div class="contact-card__side">
+            <div class="contact-mini"><span>LOKATSIYA</span><strong>Munich, Germaniya</strong></div>
+            <div class="contact-mini"><span>VAQT</span><strong>24 / 7 onlayn</strong></div>
+            <div class="contact-mini"><span>TIL</span><strong>O‘zbekcha</strong></div>
+            <button type="button" class="btn btn--primary" data-scroll-to="#home">Bosh sahifaga qaytish ↑</button>
+          </div>
+        </div>
+
+        <!-- Feedback form — sends the message to Telegram -->
+        <div class="feedback-card" id="feedback">
+          <div class="feedback-card__head">
+            <p class="kicker">15 / FIKR QOSHISH</p>
+            <h2 class="feedback-card__title">Fikringizni <em>yuboring</em></h2>
+            <p>Sayt haqida fikr, taklif yoki xatolik haqida xabar yozing — xabar to‘g‘ridan-to‘g‘ri Telegramga yuboriladi.</p>
+          </div>
+          <form class="feedback-form" id="telegramForm" novalidate>
+            <label class="feedback-field">
+              <span>Ismingiz <small>(ixtiyoriy)</small></span>
+              <input type="text" id="feedbackName" name="name" maxlength="60" placeholder="Masalan: Aziz" autocomplete="name">
+            </label>
+            <label class="feedback-field">
+              <span>Fikringiz</span>
+              <textarea id="feedbackMessage" name="message" rows="5" maxlength="1000" placeholder="BMW WORLD haqida nima deyishni istaysiz?" required></textarea>
+            </label>
+            <div class="feedback-form__foot">
+              <p class="feedback-status" id="feedbackStatus" role="status" aria-live="polite">Xabar yuborilganda sizga xabar beriladi.</p>
+              <div class="feedback-form__actions">
+                <a class="btn btn--ghost btn--small" id="feedbackShare" href="#" target="_blank" rel="noopener noreferrer">Telegramda ulashish ↗</a>
+                <button type="submit" class="btn btn--primary" id="feedbackSubmit">Telegramga yuborish ➤</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>© 2026 BMW WORLD. Ma'lumotlar ochiq manbalardan jamlangan.</span>
+      <span>Sayt muallifi: <b>BMW WORLD Studio</b> · Fan loyihasi uchun yaratilgan</span>
+      <span>BMW va BMW logotipi BMW AG ning ro‘yxatdan o‘tgan savdo belgilaridir.</span>
+    </div>
+  </footer>
+
+  <button type="button" class="to-top" id="toTop" aria-label="Yuqoriga qaytish">↑</button>
+
+  <!-- CAR DETAIL MODAL -->
+  <div class="modal" id="carModal" role="dialog" aria-modal="true" aria-labelledby="carModalTitle" hidden>
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog">
+      <button type="button" class="modal__close" data-close-modal aria-label="Yopish">×</button>
+      <div id="carModalContent"></div>
+    </div>
+  </div>
+
+  <!-- GALLERY LIGHTBOX -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Galereya ko‘rish" hidden>
+    <button type="button" class="lightbox__close" id="lightboxClose" aria-label="Yopish">×</button>
+    <button type="button" class="lightbox__nav lightbox__nav--prev" id="lightboxPrev" aria-label="Oldingi rasm">‹</button>
+    <figure class="lightbox__figure">
+      <img id="lightboxImage" alt="">
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+    <button type="button" class="lightbox__nav lightbox__nav--next" id="lightboxNext" aria-label="Keyingi rasm">›</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
